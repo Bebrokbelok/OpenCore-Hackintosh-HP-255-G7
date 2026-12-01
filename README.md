@@ -8,7 +8,7 @@ Credits:
 [GenSMBIOS](https://github.com/corpnewt/gensmbios)
 
 > [!WARNING]
-> **Generate you oun SMBIOS for MacBookPro16,2**
+> **Generate you oun SMBIOS for MacBookPro16,2 (I don't know if it's necessary to use this one)**
 
 > **Tested on macOS 15 Sequoia. Try macOS 13 and lower, 14-15 unstable**
 
